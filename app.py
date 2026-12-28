@@ -530,6 +530,8 @@ def export_pdf_bytes(report: dict, checks: list) -> bytes:
         font_name = "Helvetica"
 
     def clean_txt(val: str) -> str:
+            val = "" if val is None else str(val)
+        
         s = str(val or "")
         return s if use_unicode else s.encode("latin-1", "replace").decode("latin-1")
 
