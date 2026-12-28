@@ -445,4 +445,4 @@ def save_draft(d: dict) -> dict:
 
 def apply_edit(i: dict, b: dict):
     f = b.get("field_name")
-    y = str(b.get("year") 
+    y = str(b.get("year") ),
