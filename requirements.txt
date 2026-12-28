@@ -2,4 +2,4 @@ fastapi
 uvicorn
 python-multipart
 pdfplumber
-openpy
+openpyxl
