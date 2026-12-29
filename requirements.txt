@@ -5,3 +5,4 @@ pdfplumber
 openpyxl
 fpdf
 matplotlib
+weasyprint
