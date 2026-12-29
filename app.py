@@ -200,7 +200,7 @@ BASE_DIR = Path(__file__).resolve().parent
 KEY_FILE = BASE_DIR / ".gemini_api_key"
 OUT_DIR = BASE_DIR / "output"
 OUT_DIR.mkdir(parents=True, exist_ok=True)
-MODEL_ID = os.getenv("GEMINI_MODEL", "gemini-2.5-flash")
+MODEL_ID = os.getenv("GEMINI_MODEL", "gemini-3.6-flash")
 
 
 def _get_st_session():
